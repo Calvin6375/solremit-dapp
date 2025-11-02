@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+target/
+.anchor/
+
+# Build outputs
+dist/
+build/
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+
+# Test coverage
+coverage/
+.nyc_output
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Wallet keypairs (NEVER COMMIT!)
+*.json
+!package.json
+!package-lock.json
+test-ledger/
+
+# Keep IDL files
+!app/src/idl/**/*.json
+

@@ -1,0 +1,23 @@
+{
+  "name": "solremit-dapp",
+  "version": "0.1.0",
+  "description": "Cross-Border Remittance DApp on Solana",
+  "main": "index.js",
+  "scripts": {
+    "build": "anchor build",
+    "deploy": "anchor deploy --provider.cluster devnet",
+    "test": "anchor test",
+    "dev": "cd app && npm run dev"
+  },
+  "keywords": [
+    "solana",
+    "blockchain",
+    "remittance",
+    "defi",
+    "anchor",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
